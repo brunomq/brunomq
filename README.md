@@ -1,16 +1,20 @@
-### Hi, I'm Bruno 👋 — DevOps engineer since 2018, based in Germany.
+### Hi, I'm Bruno 👋 — DevOps & Infrastructure Engineer based in Germany.
 
-For the past 7+ years I've built and operated cloud infrastructure
-professionally — currently as a **freelance DevOps engineer** (since 2024).
-My day job lives in **AWS, Terraform, and Kubernetes**: IaC, CI/CD,
-container platforms, and keeping production boring in the best way.
+IT professional with **14+ years of experience**, including **7+ years
+specializing in DevOps**, cloud infrastructure, Kubernetes, infrastructure as
+code and CI/CD. My core toolkit: **AWS, Terraform, and Kubernetes**.
 
-This GitHub hosts my **personal projects** — the lab where I experiment
-outside client work: a $0/month GitOps cloud, self-hosted AI on a single
-laptop GPU, and the tooling around them.
+Since relocating to Germany, I have continued developing my technical
+expertise through independent engineering projects focused on cloud-native
+infrastructure, GitOps, automation, security and self-hosted AI systems.
 
-Open to DevOps/platform roles in Germany —
-**unrestricted work rights, no sponsorship needed.**
+This GitHub portfolio showcases practical implementations, architectural
+decisions, operational challenges and lessons learned from building and
+managing personal infrastructure.
+
+Open to **DevOps, Platform Engineering, Cloud Infrastructure and AI
+Infrastructure** opportunities in Germany.
+Authorized to work in Germany — **no visa sponsorship required.**
 
 ### Personal projects
 
